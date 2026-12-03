@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.12+20261203.eea6884 (2026-12-03)
+
+# API Changelog 1.12 vs. 1.12
+
+
+## API Changes
+
+### GET /ai/email-template-recommendation/{vendorId}/invoices/{invoiceId}
+- :warning: api path removed without deprecation
+
+
+### GET /ai/payment-methods-recommendation/vendor/{vendorId}/customer/{customerReference}
+- :warning: api path removed without deprecation
+
 ## v1.12+20261116.6db41d0 (2026-11-16)
 
 # API Changelog 1.12 vs. 1.12
