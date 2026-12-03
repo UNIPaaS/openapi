@@ -13,6 +13,8 @@ here automatically by the producer's CI; do not hand-edit the spec.
 - `CHANGELOG.md` - generated diff between releases.
 - `scripts/publish.ts` - change-detect + ordering guard, commits latest + cuts a release; invoked by
   the producer's CI as `npm run publish:spec` after a production deploy.
+- `.nvmrc` - the Node CI tests on, which is the producer's: `publish.ts` runs inside UNIPaaS/platform-api's
+  `publish-openapi` job on that repository's `.nvmrc` Node. Move both together.
 - `scripts/release-tag.ts` - computes the provenance tag; pure, unit-tested.
 
 Scripts are strict TypeScript run with `tsx` (no build step); `tsc --noEmit` is the typecheck gate.
