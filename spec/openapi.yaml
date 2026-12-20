@@ -539,6 +539,14 @@ paths:
           in: path
           schema:
             type: string
+        - name: sort
+          required: false
+          in: query
+          schema:
+            enum:
+              - '-created_at'
+              - +created_at
+            type: string
       responses:
         '200':
           description: ''
@@ -763,6 +771,9 @@ paths:
           required: false
           in: query
           schema:
+            enum:
+              - '-created_at'
+              - +created_at
             type: string
         - name: daterange
           required: false
@@ -2966,6 +2977,9 @@ paths:
           required: false
           in: query
           schema:
+            enum:
+              - '-created_at'
+              - +created_at
             type: string
         - name: daterange
           required: false
@@ -3088,6 +3102,9 @@ paths:
           required: false
           in: query
           schema:
+            enum:
+              - '-created_at'
+              - +created_at
             type: string
         - name: daterange
           required: false

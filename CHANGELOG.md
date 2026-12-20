@@ -1,5 +1,33 @@
 # Changelog
 
+## v1.12+20261220.1d7fa2b (2026-12-20)
+
+# API Changelog 1.12 vs. 1.12
+
+
+## API Changes
+
+### GET /vendors/{vendorId}/embedded/payouts
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `+created_at` to the `query` request parameter `sort`
+-  added the new enum value `-created_at` to the `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/payments
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `+created_at` to the `query` request parameter `sort`
+-  added the new enum value `-created_at` to the `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/payouts-report
+-  added the new optional `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/payouts/{payoutId}/transactions
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `+created_at` to the `query` request parameter `sort`
+-  added the new enum value `-created_at` to the `query` request parameter `sort`
+
 ## v1.12+20261203.eea6884 (2026-12-03)
 
 # API Changelog 1.12 vs. 1.12

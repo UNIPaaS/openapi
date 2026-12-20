@@ -888,6 +888,18 @@
             "schema": {
               "type": "string"
             }
+          },
+          {
+            "name": "sort",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "enum": [
+                "-created_at",
+                "+created_at"
+              ],
+              "type": "string"
+            }
           }
         ],
         "responses": {
@@ -1264,6 +1276,10 @@
             "required": false,
             "in": "query",
             "schema": {
+              "enum": [
+                "-created_at",
+                "+created_at"
+              ],
               "type": "string"
             }
           },
@@ -4956,6 +4972,10 @@
             "required": false,
             "in": "query",
             "schema": {
+              "enum": [
+                "-created_at",
+                "+created_at"
+              ],
               "type": "string"
             }
           },
@@ -5150,6 +5170,10 @@
             "required": false,
             "in": "query",
             "schema": {
+              "enum": [
+                "-created_at",
+                "+created_at"
+              ],
               "type": "string"
             }
           },
