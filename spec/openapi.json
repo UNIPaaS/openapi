@@ -5438,6 +5438,16 @@
         "operationId": "SmsaController_getPlatformSmsaByDate",
         "parameters": [
           {
+            "name": "date",
+            "required": false,
+            "in": "query",
+            "description": "Return only SMSA files modified after this date (ISO 8601)",
+            "example": "2026-01-01",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
             "name": "merchantId",
             "required": true,
             "in": "path",
@@ -5452,6 +5462,9 @@
           },
           "401": {
             "description": "Unauthorized"
+          },
+          "403": {
+            "description": "merchantId is not the caller's own merchant"
           }
         },
         "tags": [
@@ -7193,6 +7206,9 @@
           },
           "401": {
             "description": "Unauthorized"
+          },
+          "403": {
+            "description": "merchantId is not the caller's own merchant"
           }
         },
         "tags": [

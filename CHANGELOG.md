@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.12+20261221.b1f2124 (2026-12-21)
+
+# API Changelog 1.12 vs. 1.12
+
+
+## API Changes
+
+### GET /merchants/{merchantId}/feature-flags
+-  added the non-success response with the status `403`
+
+
+### GET /smsa/merchant/{merchantId}
+-  added the new optional `query` request parameter `date`
+-  added the non-success response with the status `403`
+
 ## v1.12+20261221.64b4467 (2026-12-21)
 
 # API Changelog 1.12 vs. 1.12

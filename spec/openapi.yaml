@@ -3270,6 +3270,13 @@ paths:
     get:
       operationId: SmsaController_getPlatformSmsaByDate
       parameters:
+        - name: date
+          required: false
+          in: query
+          description: Return only SMSA files modified after this date (ISO 8601)
+          example: '2026-01-01'
+          schema:
+            type: string
         - name: merchantId
           required: true
           in: path
@@ -3280,6 +3287,8 @@ paths:
           description: Bad Request
         '401':
           description: Unauthorized
+        '403':
+          description: merchantId is not the caller's own merchant
       tags:
         - Smsa
       security:
@@ -4328,6 +4337,8 @@ paths:
           description: Bad Request
         '401':
           description: Unauthorized
+        '403':
+          description: merchantId is not the caller's own merchant
       tags:
         - Merchant
       security:
