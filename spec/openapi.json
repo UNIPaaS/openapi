@@ -10962,6 +10962,7 @@
           "unpaid",
           "expired",
           "paid",
+          "double paid",
           "declined"
         ]
       },

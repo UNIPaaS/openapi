@@ -7277,6 +7277,7 @@ components:
         - unpaid
         - expired
         - paid
+        - double paid
         - declined
     Shopper:
       type: object

@@ -1,5 +1,31 @@
 # Changelog
 
+## v1.12+20261221.64b4467 (2026-12-21)
+
+# API Changelog 1.12 vs. 1.12
+
+
+## API Changes
+
+### POST /pay-ins/checkout
+- :warning: added the new `double paid` enum value to the `status` response property for the response status `201`
+
+
+### GET /pay-ins/checkout/{signedLinkId}
+- :warning: added the new `double paid` enum value to the `status` response property for the response status `201`
+
+
+### PATCH /pay-ins/checkout/{signedLinkId}
+- :warning: added the new `double paid` enum value to the `status` response property for the response status `201`
+
+
+### POST /pay-ins/checkout/{signedLinkId}/expire
+- :warning: added the new `double paid` enum value to the `status` response property for the response status `201`
+
+
+### POST /pay-ins/{authorizationId}/reschedule
+- :warning: added the new `double paid` enum value to the `status` response property for the response status `201`
+
 ## v1.12+20261220.1d7fa2b (2026-12-20)
 
 # API Changelog 1.12 vs. 1.12
