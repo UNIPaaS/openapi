@@ -1145,6 +1145,24 @@ paths:
     get:
       operationId: PayoutController_getPayouts
       parameters:
+        - name: order
+          required: false
+          in: query
+          schema:
+            enum:
+              - '-created_at'
+              - +created_at
+              - DESC
+              - ASC
+            type: string
+        - name: limit
+          required: false
+          in: query
+          example: 3
+          schema:
+            minimum: 1
+            maximum: 1000
+            type: number
         - name: currency
           required: false
           in: query
@@ -1167,16 +1185,6 @@ paths:
                 - declined
                 - unknown
                 - in_review
-        - name: order
-          required: false
-          in: query
-          example: DESC
-          schema: {}
-        - name: limit
-          required: false
-          in: query
-          example: 3
-          schema: {}
       responses:
         '201':
           description: ''

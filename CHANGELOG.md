@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.12+20261222.9bcae5f (2026-12-22)
+
+# API Changelog 1.12 vs. 1.12
+
+
+## API Changes
+
+### GET /payouts
+- :warning: the `query` request parameter `order` was restricted to a list of enum values
+- :warning: for the `query` request parameter `limit`, the type/format was changed from ``/`` to `number`/``
+- :warning: for the `query` request parameter `limit`, the max was set to `1000.00`
+- :warning: for the `query` request parameter `limit`, the min was set to `1.00`
+-  added the new enum value `+created_at` to the `query` request parameter `order`
+-  added the new enum value `-created_at` to the `query` request parameter `order`
+-  added the new enum value `ASC` to the `query` request parameter `order`
+-  added the new enum value `DESC` to the `query` request parameter `order`
+-  for the `query` request parameter `order`, the type/format was generalized from ``/`` to `string`/``
+
 ## v1.12+20261222.82cdd26 (2026-12-22)
 
 # API Changelog 1.12 vs. 1.12
