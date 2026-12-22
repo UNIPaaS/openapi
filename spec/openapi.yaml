@@ -2304,7 +2304,14 @@ paths:
   /webhooks:
     get:
       operationId: WebhookController_getWebhooks
-      parameters: []
+      parameters:
+        - name: sort
+          required: false
+          in: query
+          description: Field to sort by; a leading "-" sorts descending. Defaults to -createdAt
+          example: '-createdAt'
+          schema:
+            type: string
       responses:
         '200':
           description: ''
@@ -3325,6 +3332,13 @@ paths:
           in: query
           schema:
             type: string
+        - name: status
+          required: false
+          in: query
+          description: Comma-separated notification statuses
+          example: unread
+          schema:
+            type: string
         - name: vendorId
           required: true
           in: path
@@ -3478,6 +3492,37 @@ paths:
         - name: paymentStatus
           required: false
           in: query
+          schema:
+            type: string
+        - name: daterange
+          required: false
+          in: query
+          description: Created between [from, to)
+          example:
+            - '2026-01-01'
+            - '2026-02-01'
+          schema:
+            type: array
+            items:
+              type: string
+              format: date-time
+        - name: amount
+          required: false
+          in: query
+          example: '100.5'
+          schema:
+            type: string
+        - name: currency
+          required: false
+          in: query
+          example: GBP
+          schema:
+            type: string
+        - name: sort
+          required: false
+          in: query
+          description: Field to sort by; a leading "-" sorts descending
+          example: '-createdAt'
           schema:
             type: string
       responses:

@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.12+20261222.82cdd26 (2026-12-22)
+
+# API Changelog 1.12 vs. 1.12
+
+
+## API Changes
+
+### GET /vendors/{vendorId}/invoices
+-  added the new optional `query` request parameter `amount`
+-  added the new optional `query` request parameter `currency`
+-  added the new optional `query` request parameter `daterange`
+-  added the new optional `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/notifications
+-  added the new optional `query` request parameter `status`
+
+
+### GET /webhooks
+-  added the new optional `query` request parameter `sort`
+
 ## v1.12+20261221.b1f2124 (2026-12-21)
 
 # API Changelog 1.12 vs. 1.12
