@@ -203,6 +203,18 @@
             "required": false,
             "in": "query",
             "schema": {
+              "enum": [
+                "-created_at",
+                "+created_at",
+                "-dueDate",
+                "+dueDate",
+                "-amount",
+                "+amount",
+                "-currency",
+                "+currency",
+                "-status",
+                "+status"
+              ],
               "type": "string"
             }
           },
@@ -2700,6 +2712,32 @@
             "schema": {
               "type": "string"
             }
+          },
+          {
+            "name": "sort",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "enum": [
+                "+created_at",
+                "-created_at",
+                "+updated_at",
+                "-updated_at",
+                "+merchant_id",
+                "-merchant_id",
+                "+merchant_name",
+                "-merchant_name",
+                "+vendor_id",
+                "-vendor_id",
+                "+vendor_name",
+                "-vendor_name",
+                "+campaign",
+                "-campaign",
+                "+status",
+                "-status"
+              ],
+              "type": "string"
+            }
           }
         ],
         "responses": {
@@ -3879,6 +3917,16 @@
             "description": "Field to sort by; a leading \"-\" sorts descending. Defaults to -createdAt",
             "example": "-createdAt",
             "schema": {
+              "enum": [
+                "-createdAt",
+                "createdAt",
+                "-updatedAt",
+                "updatedAt",
+                "-url",
+                "url",
+                "-email",
+                "email"
+              ],
               "type": "string"
             }
           }
@@ -5524,6 +5572,20 @@
             "required": false,
             "in": "query",
             "schema": {
+              "enum": [
+                "-created_at",
+                "+created_at",
+                "-updated_at",
+                "+updated_at",
+                "-status",
+                "+status",
+                "-type",
+                "+type",
+                "-importance",
+                "+importance",
+                "-severity",
+                "+severity"
+              ],
               "type": "string"
             }
           },
@@ -5855,9 +5917,25 @@
             "name": "sort",
             "required": false,
             "in": "query",
-            "description": "Field to sort by; a leading \"-\" sorts descending",
+            "description": "Field to sort by; a leading \"-\" sorts descending, \"+\" ascending",
             "example": "-createdAt",
             "schema": {
+              "enum": [
+                "-createdAt",
+                "+createdAt",
+                "-updatedAt",
+                "+updatedAt",
+                "-dueDate",
+                "+dueDate",
+                "-totalAmount",
+                "+totalAmount",
+                "-currency",
+                "+currency",
+                "-paymentStatus",
+                "+paymentStatus",
+                "-reference",
+                "+reference"
+              ],
               "type": "string"
             }
           }
@@ -6392,6 +6470,16 @@
             "required": false,
             "in": "query",
             "schema": {
+              "enum": [
+                "-createdAt",
+                "+createdAt",
+                "-updatedAt",
+                "+updatedAt",
+                "-status",
+                "+status",
+                "-reference",
+                "+reference"
+              ],
               "type": "string"
             }
           },
@@ -6927,6 +7015,14 @@
             "required": false,
             "in": "query",
             "schema": {
+              "enum": [
+                "-chargebackDate",
+                "+chargebackDate",
+                "-updateDate",
+                "+updateDate",
+                "-amount",
+                "+amount"
+              ],
               "type": "string"
             }
           },

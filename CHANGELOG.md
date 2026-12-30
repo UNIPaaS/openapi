@@ -1,5 +1,97 @@
 # Changelog
 
+## v1.12+20261230.cb62c73 (2026-12-30)
+
+# API Changelog 1.12 vs. 1.12
+
+
+## API Changes
+
+### GET /campaigns/vendors
+-  added the new optional `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/authorizations
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `+amount` to the `query` request parameter `sort`
+-  added the new enum value `+created_at` to the `query` request parameter `sort`
+-  added the new enum value `+currency` to the `query` request parameter `sort`
+-  added the new enum value `+dueDate` to the `query` request parameter `sort`
+-  added the new enum value `+status` to the `query` request parameter `sort`
+-  added the new enum value `-amount` to the `query` request parameter `sort`
+-  added the new enum value `-created_at` to the `query` request parameter `sort`
+-  added the new enum value `-currency` to the `query` request parameter `sort`
+-  added the new enum value `-dueDate` to the `query` request parameter `sort`
+-  added the new enum value `-status` to the `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/chargebacks
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `+amount` to the `query` request parameter `sort`
+-  added the new enum value `+chargebackDate` to the `query` request parameter `sort`
+-  added the new enum value `+updateDate` to the `query` request parameter `sort`
+-  added the new enum value `-amount` to the `query` request parameter `sort`
+-  added the new enum value `-chargebackDate` to the `query` request parameter `sort`
+-  added the new enum value `-updateDate` to the `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/invoices
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `+createdAt` to the `query` request parameter `sort`
+-  added the new enum value `+currency` to the `query` request parameter `sort`
+-  added the new enum value `+dueDate` to the `query` request parameter `sort`
+-  added the new enum value `+paymentStatus` to the `query` request parameter `sort`
+-  added the new enum value `+reference` to the `query` request parameter `sort`
+-  added the new enum value `+totalAmount` to the `query` request parameter `sort`
+-  added the new enum value `+updatedAt` to the `query` request parameter `sort`
+-  added the new enum value `-createdAt` to the `query` request parameter `sort`
+-  added the new enum value `-currency` to the `query` request parameter `sort`
+-  added the new enum value `-dueDate` to the `query` request parameter `sort`
+-  added the new enum value `-paymentStatus` to the `query` request parameter `sort`
+-  added the new enum value `-reference` to the `query` request parameter `sort`
+-  added the new enum value `-totalAmount` to the `query` request parameter `sort`
+-  added the new enum value `-updatedAt` to the `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/mandates
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `+createdAt` to the `query` request parameter `sort`
+-  added the new enum value `+reference` to the `query` request parameter `sort`
+-  added the new enum value `+status` to the `query` request parameter `sort`
+-  added the new enum value `+updatedAt` to the `query` request parameter `sort`
+-  added the new enum value `-createdAt` to the `query` request parameter `sort`
+-  added the new enum value `-reference` to the `query` request parameter `sort`
+-  added the new enum value `-status` to the `query` request parameter `sort`
+-  added the new enum value `-updatedAt` to the `query` request parameter `sort`
+
+
+### GET /vendors/{vendorId}/notifications
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `+created_at` to the `query` request parameter `sort`
+-  added the new enum value `+importance` to the `query` request parameter `sort`
+-  added the new enum value `+severity` to the `query` request parameter `sort`
+-  added the new enum value `+status` to the `query` request parameter `sort`
+-  added the new enum value `+type` to the `query` request parameter `sort`
+-  added the new enum value `+updated_at` to the `query` request parameter `sort`
+-  added the new enum value `-created_at` to the `query` request parameter `sort`
+-  added the new enum value `-importance` to the `query` request parameter `sort`
+-  added the new enum value `-severity` to the `query` request parameter `sort`
+-  added the new enum value `-status` to the `query` request parameter `sort`
+-  added the new enum value `-type` to the `query` request parameter `sort`
+-  added the new enum value `-updated_at` to the `query` request parameter `sort`
+
+
+### GET /webhooks
+- :warning: the `query` request parameter `sort` was restricted to a list of enum values
+-  added the new enum value `-createdAt` to the `query` request parameter `sort`
+-  added the new enum value `-email` to the `query` request parameter `sort`
+-  added the new enum value `-updatedAt` to the `query` request parameter `sort`
+-  added the new enum value `-url` to the `query` request parameter `sort`
+-  added the new enum value `createdAt` to the `query` request parameter `sort`
+-  added the new enum value `email` to the `query` request parameter `sort`
+-  added the new enum value `updatedAt` to the `query` request parameter `sort`
+-  added the new enum value `url` to the `query` request parameter `sort`
+
 ## v1.12+20261222.9bcae5f (2026-12-22)
 
 # API Changelog 1.12 vs. 1.12
